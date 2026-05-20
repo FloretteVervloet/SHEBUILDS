@@ -1,0 +1,16 @@
+/node_modules
+/.next
+/out
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+.vercel
+next-env.d.ts
+.tsbuildinfo
+
+# Internal brand strategy — keep local, out of the repo
+SHEBUILDS_Merkstrategie.docx
+SHEBUILDS_Merkstrategie.md
+shebuilds-contentplan.md

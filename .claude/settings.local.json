@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p public/brand)",
+      "Bash(cp '__TRACKED_VAR__/illustrations/FVV_FLORETTE VERVLOET_BRANDING_BRANDMARK_FULL_SIGNAL GREEN.png' public/brand/brandmark-full.png)",
+      "Bash(cp '__TRACKED_VAR__/illustrations/FVV_FLORETTE VERVLOET_BRANDING_BRANDMARK_OUTLINE_SIGNAL GREEN.png' public/brand/brandmark-outline-signal.png)",
+      "Bash(cp '__TRACKED_VAR__/illustrations/FVV_FLORETTE VERVLOET_BRANDING_BRANDMARK_OUTLINE_MOSS GREEN.png' public/brand/brandmark-outline-moss.png)",
+      "Bash(cp '__TRACKED_VAR__/illustrations/FVV_FLORETTE VERVLOET_BRANDING_BRANDMARK_SMALL_SIGNAL GREEN.png' public/brand/brandmark-small.png)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
